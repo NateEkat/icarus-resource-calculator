@@ -9,7 +9,7 @@ import { kebabCasify } from "../data/helper";
 
 // tells you if there are duplicate ids in the sortedCraftables.json file
 function findDuplicates() {
-  let file = editJsonFile("./data/sortedCraftables.json");
+  const file = editJsonFile("./data/sortedCraftables.json");
 
   const craftables = file.get();
 
@@ -33,7 +33,7 @@ function findDuplicates() {
 async function findAndFixDuplicates() {
   const prompt = inquirer.createPromptModule();
 
-  let file = editJsonFile("./data/sortedCraftables.json");
+  const file = editJsonFile("./data/sortedCraftables.json");
 
   try {
     const craftables = file.get();
@@ -89,7 +89,7 @@ async function findAndFixDuplicates() {
 
 // scans the sortedCraftables.json file and tells you if there are craftables that are depending on a ressource that is not in the file
 async function findMissingRessource() {
-  let file = editJsonFile("./data/sortedCraftables.json");
+  const file = editJsonFile("./data/sortedCraftables.json");
 
   const craftables = file.get();
 
@@ -150,7 +150,7 @@ async function findMissingRessource() {
 
 // scan and fetch images from imageUrl and warn if there is no image
 async function fixImages() {
-  let file = editJsonFile("./data/sortedCraftables.json");
+  const file = editJsonFile("./data/sortedCraftables.json");
 
   const craftables = file.get();
 
@@ -193,7 +193,7 @@ async function fixImages() {
 }
 
 async function kebabCaseBenchNames() {
-  let file = editJsonFile("./data/craftables.json");
+  const file = editJsonFile("./data/craftables.json");
 
   const craftables = file.get();
 

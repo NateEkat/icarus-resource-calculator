@@ -1,4 +1,4 @@
-import craftablesJSON from "./craftables.json" assert { type: "json" };
+import craftablesJSON from "./craftables.json" with { type: "json" };
 
 export interface CraftItem {
   id: string;
@@ -16,7 +16,6 @@ export interface Craftable {
   quantityProduced?: number;
 }
 
-// @ts-ignore
 export const craftables: Record<string, Craftable[]> = craftablesJSON as Record<
   string,
   Craftable[]

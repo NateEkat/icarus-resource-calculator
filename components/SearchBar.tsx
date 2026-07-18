@@ -6,7 +6,7 @@ import { Fragment, useMemo, useRef, useState } from "react";
 import { Craftable } from "../data";
 import { craftablesToFlatArray } from "../data/helper";
 
-import styles from "/styles/SearchBar.module.css";
+import styles from "../styles/SearchBar.module.css";
 
 const Choice = styled.div<{ active: boolean; selected: boolean }>`
   display: flex;

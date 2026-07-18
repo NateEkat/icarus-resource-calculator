@@ -239,7 +239,6 @@ describe("Decomposer", () => {
     it("test with one resource", () => {
       const decomposer = new Decomposer();
 
-      const wood = getResourceFromResourceId("wood");
       const amount = 4;
 
       const result = decomposer.mergeDuplicates([
@@ -252,7 +251,6 @@ describe("Decomposer", () => {
     it("test with multiples resources but no duplicates", () => {
       const decomposer = new Decomposer();
 
-      const wood = getResourceFromResourceId("wood");
       const amount = 4;
 
       const result = decomposer.mergeDuplicates([
@@ -269,7 +267,6 @@ describe("Decomposer", () => {
     it("test with multiples resources and duplicates", () => {
       const decomposer = new Decomposer();
 
-      const wood = getResourceFromResourceId("wood");
       const amount = 4;
 
       const result = decomposer.mergeDuplicates([

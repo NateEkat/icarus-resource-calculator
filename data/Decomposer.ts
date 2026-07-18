@@ -33,7 +33,7 @@ export class Decomposer {
     craftable: Craftable,
     amount = 1,
     forcedVariants?: string[]
-  ): any {
+  ): ResourceWithAmount[] {
     const resources: Array<ResourceWithAmount> = [];
 
     if (craftable.craft !== undefined) {

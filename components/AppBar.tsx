@@ -2,6 +2,7 @@ import styled from "@emotion/styled";
 import Image from "next/image";
 import Link from "next/link";
 import packageJSON from "../package.json";
+import favicon from "../public/favicon.png";
 
 const MainContainer = styled.header`
   display: flex;
@@ -25,7 +26,7 @@ export const AppBar = ({ onLogoClick }: AppBarProps) => {
         <Image
           width={40}
           height={40}
-          src={require("../public/favicon.png")}
+          src={favicon}
           alt="Icarus logo"
           onClick={onLogoClick}
         />

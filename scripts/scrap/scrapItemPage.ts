@@ -55,7 +55,7 @@ export const scrapItemPage = async (url: string) => {
 
     const name = $("h1#firstHeading").text().trim();
 
-    let itemData: Craftable = {
+    const itemData: Craftable = {
       id: kebabCasify(name),
       name,
       imageUrl: $("img.pi-image-thumbnail").attr("src") || "",
@@ -64,7 +64,7 @@ export const scrapItemPage = async (url: string) => {
     };
 
     // bench
-    let benchScrap = [
+    const benchScrap = [
       $('div[data-source="crafted_at"]'),
       $('div[data-source="bench"]'),
       $('div[data-source="benchtool"]'),

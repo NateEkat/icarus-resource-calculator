@@ -65,7 +65,7 @@ export const scrapItemsPage = async () => {
       items
         .filter((i) => !!i)
         .sort(function (a, b) {
-          var idA = a!.id.toLowerCase(),
+          const idA = a!.id.toLowerCase(),
             idB = b!.id.toLowerCase();
           if (idA < idB) return -1;
           if (idA > idB) return 1;

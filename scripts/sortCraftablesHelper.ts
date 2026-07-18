@@ -6,7 +6,7 @@ import { Craftable } from "../data";
 // It will prompt you for each craftable in the unsortedCraftables category, asking you to select a category.
 
 async function main() {
-  let file = editJsonFile("./data/sortedCraftables.json");
+  const file = editJsonFile("./data/sortedCraftables.json");
 
   const categories = Object.keys(file.get()).sort((a, b) => a.localeCompare(b));
 
