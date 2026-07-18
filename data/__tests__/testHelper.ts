@@ -8,8 +8,9 @@ export const getResourceWithAmount = (
 ): ResourceWithAmount => {
   return {
     ...craftable,
-    craft: craftable.craft?.map((craftItem) => ({
-      ...craftItem,
+    craft: (craftable.craft ?? []).map((craftItem) => ({
+      ...getResourceFromResourceId(craftItem.id),
+      craft: [],
       amount: craftItem.amount * amount,
     })),
     amount,

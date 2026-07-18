@@ -1,7 +1,7 @@
 import styled from "@emotion/styled";
 import Image from "next/image";
 import Link from "next/link";
-import { version } from "../package.json";
+import packageJSON from "../package.json";
 
 const MainContainer = styled.header`
   display: flex;
@@ -29,7 +29,7 @@ export const AppBar = ({ onLogoClick }: AppBarProps) => {
           alt="Icarus logo"
           onClick={onLogoClick}
         />
-        Icarus Resource Calculator v{version}
+        Icarus Resource Calculator v{packageJSON.version}
       </h1>
 
       <Links>

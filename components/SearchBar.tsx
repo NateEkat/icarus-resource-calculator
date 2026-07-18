@@ -27,7 +27,7 @@ interface SearchBarProps {
 }
 
 export function SearchBar({ onAddToCraftList }: SearchBarProps) {
-  const [craftable, setCraftable] = useState<any>();
+  const [craftable, setCraftable] = useState<Craftable>();
   const [query, setQuery] = useState("");
 
   const choices = useMemo(
@@ -81,14 +81,16 @@ export function SearchBar({ onAddToCraftList }: SearchBarProps) {
           shouldNextOnChangeCallBeIgnored.current = true;
         }}
       >
-        <Combobox.Input<"input", Craftable | undefined>
+        <Combobox.Input
           autoComplete="off"
           ref={inputRef}
           placeholder="Search for a craftable item"
           className={styles.input}
           value={query}
           onChange={(event) => setQuery(event.target.value)}
-          displayValue={(craftable) => craftable?.name ?? ""}
+          displayValue={(craftable: Craftable | undefined) =>
+            craftable?.name ?? ""
+          }
         />
         <Combobox.Options className={styles.options}>
           {filteredChoices.map((craftable) => (

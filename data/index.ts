@@ -1,4 +1,4 @@
-import craftablesJSON from "./craftables.json" with { type: "json" };
+import craftablesJSON from "./craftables.json" assert { type: "json" };
 
 export interface CraftItem {
   id: string;
